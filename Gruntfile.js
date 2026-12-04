@@ -31,6 +31,7 @@ module.exports = function( grunt ) {
 		uglify: {
 			options: {
 				preserveComments: 'some',
+				compress: { arrows: false }, // keep ES5 output (no arrow functions)
 				banner: '/* <%= pkg.title %> */\n'
 			},
 			admin: {
