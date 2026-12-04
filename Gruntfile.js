@@ -266,11 +266,6 @@ module.exports = function( grunt ) {
 				version1: 'plugin',
 				version2: grunt.file.read('black-studio-tinymce-widget.php').match( /version = '(.*)'/ )[1],
 				compare: '=='
-			},
-			tested_up_to: { //Check plugin header "Tested up to" against the same value in readme.txt
-				version1: grunt.file.read('readme.txt').match( /Tested up to: (.*)/ )[1],
-				version2: grunt.file.read('black-studio-tinymce-widget.php').match( /Tested up to: (.*)/ )[1],
-				compare: '=='
 			}
 		},
 

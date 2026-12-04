@@ -58,7 +58,7 @@ var bstw;
 									if ( bstw( id ).get_mode() === 'visual' ) {
 										bstw( id ).update_content();
 									}
-									$( '#' + id ).change();
+									$( '#' + id ).trigger( 'change' );
 								});
 								$( '#' + id ).addClass( 'active' ).removeClass( 'activating' );
 							};
@@ -185,7 +185,7 @@ var bstw;
 			// Checks and settings to run before opening the widget
 			prepare: function() {
 				// Check for widgets with duplicate ids
-				if ( $( '[name="' + this.get_textarea().attr( 'name' ) + '"]' ).size() > 1) {
+				if ( $( '[name="' + this.get_textarea().attr( 'name' ) + '"]' ).length > 1) {
 					if ( $( 'div.error', this.get_widget_inside() ).length === 0 ) {
 						this.get_widget_inside().prepend( '<div class="error"><strong>' + bstw_data.error_duplicate_id + '</strong></div>' );
 					}
@@ -340,7 +340,7 @@ var bstw;
 		}
 		
 		// Event handler for window resize (needed for responsive behavior)
-		$( window ).resize(function() {
+		$( window ).on( 'resize', function() {
 			$( 'textarea[id^=widget-black-studio-tinymce]' ).each(function() {
 				bstw( $( this ) ).responsive();
 			});

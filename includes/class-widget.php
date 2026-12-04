@@ -80,6 +80,8 @@ if ( ! class_exists( 'WP_Widget_Black_Studio_TinyMCE' ) ) {
 		 */
 		public function update( $new_instance, $old_instance ) {
 			$instance = $old_instance;
+			// Unchecked checkboxes are not submitted, so provide defaults for missing fields
+			$new_instance = wp_parse_args( (array) $new_instance, array( 'title' => '', 'text' => '', 'type' => '', 'filter' => '' ) );
 			$instance['title'] = strip_tags( $new_instance['title'] );
 			if ( current_user_can( 'unfiltered_html' ) ) {
 				$instance['text'] = $new_instance['text'];

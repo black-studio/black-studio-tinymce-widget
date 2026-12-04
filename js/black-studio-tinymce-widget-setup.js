@@ -9,7 +9,7 @@
 			if ( bstw( ed.id ).get_mode() === 'visual' ) {
 				bstw( ed.id ).update_content();
 			}
-			$( '#' + ed.id ).change();
+			$( '#' + ed.id ).trigger( 'change' );
 		});
 		$( '#' + ed.id ).addClass( 'active' ).removeClass( 'activating' );
 	}

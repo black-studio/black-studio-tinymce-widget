@@ -2,9 +2,9 @@
 Contributors: black-studio, marcochiesi, thedarkmist
 Tags: widget, editor, visual, tinymce, wysiwyg
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.2
-Stable tag: 2.7.4
+Stable tag: 2.7.5
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl.html
 
@@ -211,6 +211,12 @@ DELETE FROM wp_usermeta WHERE meta_key LIKE '_bstw%';
 `
 
 == Changelog ==
+
+= 2.7.5 (2026-12-08) =
+* Updated compatibility info with WordPress 7.2
+* Fixed PHP warnings for widget instances without the type field
+* Fixed PHP warning when saving a widget with automatic paragraphs disabled
+* Replaced deprecated jQuery event shorthands in preparation for jQuery 4
 
 = 2.7.4 (2026-08-19) =
 * Updated compatibility info with WordPress 7.1
@@ -561,6 +567,9 @@ DELETE FROM wp_usermeta WHERE meta_key LIKE '_bstw%';
 * First Beta release
 
 == Upgrade Notice ==
+
+= 2.7.5 =
+Important: Always ensure to backup your database before upgrading.
 
 = 2.7.4 =
 Important: Always ensure to backup your database before upgrading.

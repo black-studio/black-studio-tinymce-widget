@@ -3,11 +3,10 @@
 Plugin Name: Black Studio TinyMCE Widget
 Plugin URI: https://wordpress.org/plugins/black-studio-tinymce-widget/
 Description: Adds a new "Visual Editor" widget type based on the native WordPress TinyMCE editor.
-Version: 2.7.4
+Version: 2.7.5
 Author: Black Studio
 Author URI: https://www.blackstudio.it
 Requires at least: 5.0
-Tested up to: 7.1
 License: GPLv3
 Text Domain: black-studio-tinymce-widget
 Domain Path: /languages
@@ -35,7 +34,7 @@ if ( ! class_exists( 'Black_Studio_TinyMCE_Plugin' ) ) {
 		 * @var string
 		 * @since 2.0.0
 		 */
-		public static $version = '2.7.4';
+		public static $version = '2.7.5';
 
 		/**
 		 * The single instance of the plugin class
