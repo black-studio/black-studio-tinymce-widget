@@ -216,7 +216,7 @@ DELETE FROM wp_usermeta WHERE meta_key LIKE '_bstw%';
 * Updated compatibility info with WordPress 7.2
 * Fixed PHP warnings for widget instances without the type field
 * Fixed PHP warning when saving a widget with automatic paragraphs disabled
-* Replaced deprecated jQuery event shorthands in preparation for jQuery 4
+* Replaced deprecated jQuery shorthands in the widget editor scripts
 
 = 2.7.4 (2026-08-19) =
 * Updated compatibility info with WordPress 7.1
