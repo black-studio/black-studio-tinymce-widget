@@ -212,7 +212,7 @@ DELETE FROM wp_usermeta WHERE meta_key LIKE '_bstw%';
 
 == Changelog ==
 
-= 2.7.5 (2026-12-08) =
+= 2.7.5 (2026-12-06) =
 * Updated compatibility info with WordPress 7.2
 * Fixed PHP warnings for widget instances without the type field
 * Fixed PHP warning when saving a widget with automatic paragraphs disabled

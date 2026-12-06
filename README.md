@@ -218,7 +218,7 @@ You may use the following SQL queries for removal (Note: adjust table prefix acc
 
 ## Changelog ##
 
-### 2.7.5 (2026-12-08) ###
+### 2.7.5 (2026-12-06) ###
 * Updated compatibility info with WordPress 7.2
 * Fixed PHP warnings for widget instances without the type field
 * Fixed PHP warning when saving a widget with automatic paragraphs disabled
