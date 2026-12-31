@@ -10,7 +10,8 @@
   "overrides": {
     "minimatch": ">=3.1.4",
     "tmp": ">=0.2.6",
-    "adm-zip": "^0.6.0",
+    "adm-zip": "^0.6.1",
+    "lodash": "^4.18.1",
     "js-yaml": "^3.15.0"
   },
   "devDependencies": {
